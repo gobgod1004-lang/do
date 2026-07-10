@@ -1,0 +1,6 @@
+{
+  "name": "봄날이 - 독거노인 AI 동반자",
+  "description": "홀로 계신 어르신들을 위한 따뜻하고 친근한 AI 대화 로봇입니다. 음성 대화, 건강 돌봄(약 복용 확인), 치매 예방 퀴즈, 그리고 따뜻한 말벗 서비스를 제공합니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
